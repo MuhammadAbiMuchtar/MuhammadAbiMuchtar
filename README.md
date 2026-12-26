@@ -45,12 +45,13 @@ I am a Backend Developer with a background in Information Technology, focused on
 
 <table width="100%">
   <tr>
-    <td width="65%" valign="middle">
+    <td width="55%" align="center" valign="middle">
       I am open to collaborating on backend and web projects.<br><br>
       <strong>Feel free to contact me using the links above.</strong>
     </td>
-    <td width="35%" align="center">
-      <img src="./assets/Driving%20Video%20Games%20GIF.gif" width="240" alt="Animated night-time driving game">
+    <td width="45%" align="center">
+      <img src="./assets/5_collaboration.gif" width="160" alt="Animated collaboration pixel art">
+      <img src="./assets/Driving%20Video%20Games%20GIF.gif" width="160" alt="Animated night-time driving game">
     </td>
   </tr>
 </table>
