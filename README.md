@@ -15,11 +15,11 @@
 
 </div>
 
-## About Me
+<p align="left"><img src="./assets/about_me_pixel.gif" alt="About Me" width="320"></p>
 
 I am a Backend Developer with a background in Information Technology, focused on building reliable APIs and well-structured databases with Laravel and PostgreSQL. I am interested in backend architecture and practical AI/ML, and I value clean, maintainable solutions.
 
-<p align="left">
+<p align="center">
   <img src="https://img.shields.io/badge/LOCATION-Indonesia-0d1117?style=for-the-badge&labelColor=155e75&logo=googlemaps&logoColor=67d6e8" alt="Location: Indonesia">
   <img src="https://img.shields.io/badge/ROLE-Backend%20Developer-0d1117?style=for-the-badge&labelColor=155e75&logo=github&logoColor=67d6e8" alt="Role: Backend Developer">
   <br>
@@ -27,31 +27,28 @@ I am a Backend Developer with a background in Information Technology, focused on
   <img src="https://img.shields.io/badge/SPECIALTIES-APIs%20%7C%20Databases%20%7C%20DevOps-0d1117?style=for-the-badge&labelColor=155e75&logo=docker&logoColor=67d6e8" alt="Specialties: API development, databases, DevOps">
 </p>
 
-## Tech Stack
+<p align="left"><img src="./assets/3_tech_stack.gif" alt="Tech Stack" width="300"></p>
 
-### Languages & Framework
+<div align="center">
+
+<h3>Languages &amp; Framework</h3>
 
 <img src="https://skillicons.dev/icons?i=php,laravel,python&theme=dark" alt="PHP, Laravel, Python">
 
-### Database
+<h3>Database</h3>
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" alt="PostgreSQL, MySQL">
 
-### DevOps & Tools
+<h3>DevOps &amp; Tools</h3>
 
 <img src="https://skillicons.dev/icons?i=docker,nginx,githubactions,git,github&theme=dark" alt="Docker, Nginx, GitHub Actions, Git, GitHub">
 
-## Collaboration
+</div>
 
-<table width="100%">
-  <tr>
-    <td width="55%" align="center" valign="middle">
-      I am open to collaborating on backend and web projects.<br><br>
-      <strong>Feel free to contact me using the links above.</strong>
-    </td>
-    <td width="45%" align="center">
-      <img src="./assets/5_collaboration.gif" width="160" alt="Animated collaboration pixel art">
-      <img src="./assets/Driving%20Video%20Games%20GIF.gif" width="160" alt="Animated night-time driving game">
-    </td>
-  </tr>
-</table>
+<p align="center"><img src="./assets/5_collaboration.gif" alt="Collaboration" width="320"></p>
+
+I am open to collaborating on backend and web projects. Feel free to contact me using the links above.
+
+<p align="center">
+  <img src="./assets/Driving%20Video%20Games%20GIF.gif" width="260" alt="Animated night-time driving game">
+</p>
