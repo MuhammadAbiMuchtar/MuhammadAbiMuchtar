@@ -1,11 +1,15 @@
 <div align="center">
 
 <!-- Pixel city animation from Giphy -->
-<img src="https://media.giphy.com/media/KEATEV6uaagupaQEXW/giphy.gif" alt="Pixel night city" width="70%">
+<img src="https://media.giphy.com/media/KEATEV6uaagupaQEXW/giphy.gif" alt="Pixel night city landscape" width="85%">
 
-<h1><strong>MUHAMMAD ABI MUCHTAR</strong></h1>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=700&size=24&pause=1400&color=D1FAE5&center=true&vCenter=true&width=900&lines=MUHAMMAD+ABI+MUCHTAR" alt="Muhammad Abi Muchtar">
+</p>
 
-### **Backend Developer // Indonesia**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=700&size=16&pause=1400&color=4ADE80&center=true&vCenter=true&width=700&lines=BACKEND+DEVELOPER+%2F%2F+INDONESIA" alt="Backend Developer // Indonesia">
+</p>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=700&size=14&pause=1000&color=4ADE80&center=true&vCenter=true&random=false&width=700&lines=Building+clean+and+reliable+APIs;Working+with+Laravel+and+PostgreSQL;Exploring+AI+and+Machine+Learning;First+make+it+work%2C+then+make+it+clean)](https://git.io/typing-svg)
 
@@ -15,28 +19,26 @@
 
 </div>
 
-## **About Me**
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=700&size=18&pause=1400&color=4ADE80&width=360&lines=ABOUT+ME" alt="About Me">
+</p>
 
-I am a Backend Developer with a strong foundation in Information Technology, focused on building reliable APIs, structured databases, and scalable web systems. I enjoy transforming complex business requirements into clean, maintainable solutions that are efficient for users and easy for teams to develop. My main interests include backend architecture, database optimization, automation, and artificial intelligence, and I continuously improve my technical skills while approaching every project with attention to detail, consistency, and a commitment to practical results.
+<code>I am a Backend Developer with a strong foundation in Information Technology, focused on building reliable APIs, structured databases, and scalable web systems. I enjoy transforming complex business requirements into clean, maintainable solutions that are efficient for users and easy for teams to develop. My main interests include backend architecture, database optimization, automation, and artificial intelligence, and I continuously improve my technical skills while approaching every project with attention to detail, consistency, and a commitment to practical results.</code>
 
-<table>
+<table width="100%">
   <tr>
-    <td width="65%">
-      <strong>Location</strong><br>Indonesia
-      <br><br>
-      <strong>Role</strong><br>Backend Developer
-      <br><br>
-      <strong>Current Focus</strong><br>Laravel, PostgreSQL, AI/ML
-      <br><br>
-      <strong>Specialties</strong><br>API Development, Database Design, DevOps
-    </td>
-    <td width="35%" align="center">
-      <img src="https://media.giphy.com/media/KEATEV6uaagupaQEXW/giphy.gif" alt="Pixel night city" width="100%">
+    <td>
+      <strong>Location</strong> — <code>Indonesia</code><br><br>
+      <strong>Role</strong> — <code>Backend Developer</code><br><br>
+      <strong>Current Focus</strong> — <code>Laravel, PostgreSQL, AI/ML</code><br><br>
+      <strong>Specialties</strong> — <code>API Development, Database Design, DevOps</code>
     </td>
   </tr>
 </table>
 
-## **Tech Stack**
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=700&size=18&pause=1400&color=4ADE80&width=360&lines=TECH+STACK" alt="Tech Stack">
+</p>
 
 <div align="center">
 
@@ -54,7 +56,9 @@ I am a Backend Developer with a strong foundation in Information Technology, foc
 
 </div>
 
-## **Currently**
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=700&size=18&pause=1400&color=4ADE80&width=360&lines=CURRENTLY" alt="Currently">
+</p>
 
 - Building APIs and databases with Laravel and PostgreSQL
 - Improving backend architecture and system performance
@@ -62,7 +66,9 @@ I am a Backend Developer with a strong foundation in Information Technology, foc
 - Learning Docker and CI/CD workflows
 - Open to useful web and backend collaborations
 
-## **Core Skills**
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=700&size=18&pause=1400&color=4ADE80&width=360&lines=CORE+SKILLS" alt="Core Skills">
+</p>
 
 |     `API DEVELOPMENT`     |  `DATABASE DESIGN`   |       `DEVOPS`       |        `AI EXPLORATION`        |
 | :-----------------------: | :------------------: | :------------------: | :----------------------------: |
@@ -70,7 +76,9 @@ I am a Backend Developer with a strong foundation in Information Technology, foc
 
 <div align="center">
 
-## **Collaboration**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=700&size=18&pause=1400&color=4ADE80&center=true&vCenter=true&width=360&lines=COLLABORATION" alt="Collaboration">
+</p>
 
 I am open to collaborating on web, backend, and database projects.
 
@@ -82,6 +90,6 @@ I am open to collaborating on web, backend, and database projects.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:238636&height=100&section=footer" alt="Footer" width="100%">
 
-<img src="https://komarev.com/ghpvc/?username=MuhammadAbiMuchtar&label=VISITORS&color=238636&style=for-the-badge" alt="Profile views">
+<strong>Backend Developer | Building clean, reliable systems</strong>
 
 </div>
