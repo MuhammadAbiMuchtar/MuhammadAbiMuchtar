@@ -9,13 +9,15 @@
   <img src="./assets/2_backend_developer.gif" alt="Backend Developer in Indonesia" width="55%">
 </p>
 
-[![Email](https://img.shields.io/badge/EMAIL-1a1b27?style=for-the-badge&logo=gmail&logoColor=67d6e8)](https://mail.google.com/mail/?view=cm&fs=1&to=abimuchtarmalik@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-1a1b27?style=for-the-badge&logo=linkedin&logoColor=67d6e8)](https://www.linkedin.com/in/muhammad-abi-muchtar-873472374/)
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-1a1b27?style=for-the-badge&logo=instagram&logoColor=67d6e8)](https://www.instagram.com/abimuchtarmalik)
+<p align="center">
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=abimuchtarmalik@gmail.com"><img src="https://img.shields.io/badge/EMAIL-1a1b27?style=for-the-badge&amp;logo=gmail&amp;logoColor=67d6e8" alt="Email"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/muhammad-abi-muchtar-873472374/"><img src="https://img.shields.io/badge/LINKEDIN-1a1b27?style=for-the-badge&amp;logo=linkedin&amp;logoColor=67d6e8" alt="LinkedIn"></a>&nbsp;
+  <a href="https://www.instagram.com/abimuchtarmalik"><img src="https://img.shields.io/badge/INSTAGRAM-1a1b27?style=for-the-badge&amp;logo=instagram&amp;logoColor=67d6e8" alt="Instagram"></a>
+</p>
 
 </div>
 
-<p align="left"><img src="./assets/about_me_pixel.gif" alt="About Me" width="320"></p>
+<p align="left"><img src="./assets/about_me_pixel.gif" alt="About Me" width="260"></p>
 
 I am a Backend Developer with a background in Information Technology, focused on building reliable APIs and well-structured databases with Laravel and PostgreSQL. I am interested in backend architecture and practical AI/ML, and I value clean, maintainable solutions.
 I specialize in developing reliable APIs and well-structured databases using Laravel and PostgreSQL. My interests include backend architecture and the practical application of AI and machine learning.
@@ -28,7 +30,7 @@ I specialize in developing reliable APIs and well-structured databases using Lar
   <img src="https://img.shields.io/badge/SPECIALTIES-APIs%20%7C%20Databases%20%7C%20DevOps-0d1117?style=for-the-badge&labelColor=155e75&logo=docker&logoColor=67d6e8" alt="Specialties: API development, databases, DevOps">
 </p>
 
-<p align="left"><img src="./assets/3_tech_stack.gif" alt="Tech Stack" width="300"></p>
+<p align="left"><img src="./assets/3_tech_stack.gif" alt="Tech Stack" width="260"></p>
 
 <div align="center">
 
@@ -46,13 +48,20 @@ I specialize in developing reliable APIs and well-structured databases using Lar
 
 </div>
 
+<br><br>
+
 <p align="center">
-  I welcome opportunities to collaborate on backend and web development projects. Please feel free to contact me through the links provided above.
-  <br><br>
-  <b>Thank you for visiting my profile.</b>
+  <img src="./assets/5_collaboration.gif" width="320" alt="Collaboration">
 </p>
 
 <p align="center">
-  <img src="./assets/5_collaboration.gif" width="240" align="middle" alt="Collaboration">
-  <img src="./assets/Driving%20Video%20Games%20GIF.gif" width="160" align="middle" alt="Animated night-time driving game">
+  I welcome opportunities to collaborate on backend and web development projects. Please feel free to contact me through the links provided above.
+</p>
+
+<p align="center">
+  <img src="./assets/Driving%20Video%20Games%20GIF.gif" width="220" align="middle" alt="Animated night-time driving game">
+</p>
+
+<p align="center">
+  <b>Thank you for visiting my profile.</b>
 </p>
