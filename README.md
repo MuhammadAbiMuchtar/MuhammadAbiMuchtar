@@ -46,17 +46,13 @@ I specialize in developing reliable APIs and well-structured databases using Lar
 
 </div>
 
-<p align="center"><img src="./assets/5_collaboration.gif" alt="Collaboration" width="320"></p>
+<p align="center">
+  I welcome opportunities to collaborate on backend and web development projects. Please feel free to contact me through the links provided above.
+  <br><br>
+  <b>Thank you for visiting my profile.</b>
+</p>
 
-<table width="100%">
-  <tr>
-    <td width="70%" align="center" valign="middle">
-      I welcome opportunities to collaborate on backend and web development projects. Please feel free to contact me through the links provided above.
-      <br><br>
-      <b>Thank you for visiting my profile.</b>
-    </td>
-    <td width="30%" align="center" valign="middle">
-      <img src="./assets/Driving%20Video%20Games%20GIF.gif" width="150" alt="Animated night-time driving game">
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/5_collaboration.gif" width="240" align="middle" alt="Collaboration">
+  <img src="./assets/Driving%20Video%20Games%20GIF.gif" width="160" align="middle" alt="Animated night-time driving game">
+</p>
