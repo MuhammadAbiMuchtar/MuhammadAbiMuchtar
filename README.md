@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Local landscape coding image -->
-<img src="./assets/coding.gif" alt="Coding workspace" width="100%">
+<img src="./assets/coding.gif" alt="Coding workspace" width="75%">
 
 <p align="center">
   <img src="./assets/name.png" alt="Muhammad Abi Muchtar" width="70%">
@@ -19,16 +19,13 @@
 
 I am a Backend Developer with a strong foundation in Information Technology, focused on building reliable APIs, structured databases, and scalable web systems. I enjoy transforming complex business requirements into clean, maintainable solutions that are efficient for users and easy for teams to develop. My main interests include backend architecture, database optimization, automation, and artificial intelligence, and I continuously improve my technical skills while approaching every project with attention to detail, consistency, and a commitment to practical results.
 
-<table width="100%">
-  <tr>
-    <td>
-      <strong>Location</strong> — <code>Indonesia</code><br><br>
-      <strong>Role</strong> — <code>Backend Developer</code><br><br>
-      <strong>Current Focus</strong> — <code>Laravel, PostgreSQL, AI/ML</code><br><br>
-      <strong>Specialties</strong> — <code>API Development, Database Design, DevOps</code>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://img.shields.io/badge/LOCATION-Indonesia-0d1117?style=for-the-badge&labelColor=166534&logo=googlemaps&logoColor=4ade80" alt="Location: Indonesia">
+  <img src="https://img.shields.io/badge/ROLE-Backend%20Developer-0d1117?style=for-the-badge&labelColor=166534&logo=github&logoColor=4ade80" alt="Role: Backend Developer">
+  <br>
+  <img src="https://img.shields.io/badge/FOCUS-Laravel%20%7C%20PostgreSQL%20%7C%20AI%2FML-0d1117?style=for-the-badge&labelColor=166534&logo=laravel&logoColor=4ade80" alt="Focus: Laravel, PostgreSQL, AI and Machine Learning">
+  <img src="https://img.shields.io/badge/SPECIALTIES-APIs%20%7C%20Databases%20%7C%20DevOps-0d1117?style=for-the-badge&labelColor=166534&logo=docker&logoColor=4ade80" alt="Specialties: API development, databases, DevOps">
+</p>
 
 <p align="left"><img src="./assets/tech-stack.png" alt="Tech Stack"></p>
 
@@ -58,9 +55,13 @@ I am a Backend Developer with a strong foundation in Information Technology, foc
 
 <p align="left"><img src="./assets/core-skills.png" alt="Core Skills"></p>
 
-|     `API DEVELOPMENT`     |  `DATABASE DESIGN`   |       `DEVOPS`       |        `AI EXPLORATION`        |
-| :-----------------------: | :------------------: | :------------------: | :----------------------------: |
-| RESTful APIs with Laravel | PostgreSQL and MySQL | Docker, Nginx, CI/CD | Python and text classification |
+<p align="center">
+  <img src="https://img.shields.io/badge/API%20DEVELOPMENT-Laravel%20REST%20APIs-0d1117?style=for-the-badge&labelColor=166534&logo=laravel&logoColor=4ade80" alt="API development with Laravel">
+  <img src="https://img.shields.io/badge/DATABASE%20DESIGN-PostgreSQL%20%2B%20MySQL-0d1117?style=for-the-badge&labelColor=166534&logo=postgresql&logoColor=4ade80" alt="Database design with PostgreSQL and MySQL">
+  <br>
+  <img src="https://img.shields.io/badge/DEVOPS-Docker%20%2B%20Nginx%20%2B%20CI%2FCD-0d1117?style=for-the-badge&labelColor=166534&logo=docker&logoColor=4ade80" alt="DevOps with Docker, Nginx, and CI/CD">
+  <img src="https://img.shields.io/badge/AI%20EXPLORATION-Python%20%2B%20Text%20ML-0d1117?style=for-the-badge&labelColor=166534&logo=python&logoColor=4ade80" alt="AI exploration with Python and text machine learning">
+</p>
 
 <div align="center">
 
@@ -68,9 +69,15 @@ I am a Backend Developer with a strong foundation in Information Technology, foc
 
 I am open to collaborating on web, backend, and database projects.
 
-**Ask me about:** `Laravel` `PostgreSQL` `Docker`
+**Topics I enjoy discussing**
 
-<img src="https://media.giphy.com/media/RgZFvGuI4OxLjuSvRF/giphy.gif" width="220" alt="Pixel rain and city">
+<p align="center">
+  <img src="https://img.shields.io/badge/Laravel-Backend%20Development-0d1117?style=for-the-badge&labelColor=166534&logo=laravel&logoColor=4ade80" alt="Laravel backend development">
+  <img src="https://img.shields.io/badge/PostgreSQL-Database%20Design-0d1117?style=for-the-badge&labelColor=166534&logo=postgresql&logoColor=4ade80" alt="PostgreSQL database design">
+  <img src="https://img.shields.io/badge/Docker-Development%20Workflows-0d1117?style=for-the-badge&labelColor=166534&logo=docker&logoColor=4ade80" alt="Docker development workflows">
+</p>
+
+<img src="https://media.giphy.com/media/kl5ctZSctCbE4/200.gif" width="260" alt="Animated green pixel-art code">
 
 > _"First make it work, then make it clean."_
 
