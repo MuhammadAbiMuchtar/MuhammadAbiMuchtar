@@ -15,8 +15,7 @@
 
 </div>
 
-<p align="left"><img src="./assets/about_me_pixel.gif" alt="About Me" width="300"></p>
-<div align="center">
+<p align="left"><img src="./assets/about_me_pixel_aligned.gif" alt="About Me" width="320"></p>
 
 I am a Backend Developer with a background in Information Technology, focused on building reliable APIs and well-structured databases with Laravel and PostgreSQL. I am interested in backend architecture and practical AI/ML, and I value clean, maintainable solutions.
 
