@@ -1,35 +1,42 @@
 <div align="center">
 
 <!-- Pixel city animation from Giphy -->
-<img src="https://media.giphy.com/media/KEATEV6uaagupaQEXW/giphy.gif" alt="Pixel night city" width="100%">
+<img src="https://media.giphy.com/media/KEATEV6uaagupaQEXW/giphy.gif" alt="Pixel night city" width="70%">
 
-<h1><code>&gt; MUHAMMAD ABI MUCHTAR</code></h1>
+<h1><strong>MUHAMMAD ABI MUCHTAR</strong></h1>
 
-### `> Backend Developer // Indonesia`
+### **Backend Developer // Indonesia**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=4ADE80&center=true&vCenter=true&random=false&width=650&lines=Building+clean+and+reliable+APIs;Working+with+Laravel+and+PostgreSQL;Exploring+AI+and+Machine+Learning;First+make+it+work%2C+then+make+it+clean)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=700&size=14&pause=1000&color=4ADE80&center=true&vCenter=true&random=false&width=700&lines=Building+clean+and+reliable+APIs;Working+with+Laravel+and+PostgreSQL;Exploring+AI+and+Machine+Learning;First+make+it+work%2C+then+make+it+clean)](https://git.io/typing-svg)
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-1a1b27?style=for-the-badge&logo=github&logoColor=4ade80)](https://github.com/MuhammadAbiMuchtar)
-[![Email](https://img.shields.io/badge/EMAIL-1a1b27?style=for-the-badge&logo=gmail&logoColor=4ade80)](mailto:abimuchtarmalik@gmail.com)
+[![Email](https://img.shields.io/badge/EMAIL-1a1b27?style=for-the-badge&logo=gmail&logoColor=4ade80)](https://mail.google.com/mail/?view=cm&fs=1&to=abimuchtarmalik@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-1a1b27?style=for-the-badge&logo=linkedin&logoColor=4ade80)](https://www.linkedin.com/in/muhammad-abi-muchtar-873472374/)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-1a1b27?style=for-the-badge&logo=instagram&logoColor=4ade80)](https://www.instagram.com/abimuchtarmalik)
 
 </div>
 
-## <img src="https://media.giphy.com/media/j3OL6mSc2FeV0UHMDg/giphy.gif" width="44" alt="Pixel car"> `PLAYER_01 / ABOUT`
+## **About Me**
 
-I am a backend developer with a background in Information Technology. I enjoy turning complex processes into systems that are clean, reliable, and easy to use.
+I am a Backend Developer with a strong foundation in Information Technology, focused on building reliable APIs, structured databases, and scalable web systems. I enjoy transforming complex business requirements into clean, maintainable solutions that are efficient for users and easy for teams to develop. My main interests include backend architecture, database optimization, automation, and artificial intelligence, and I continuously improve my technical skills while approaching every project with attention to detail, consistency, and a commitment to practical results.
 
-```text
-LOCATION  : Indonesia
-ROLE      : Backend Developer
-CURRENT   : Laravel + PostgreSQL + AI/ML
-MISSION   : Build stable and useful systems
-FOCUS     : API Design / Database / DevOps
-STATUS    : Open to collaboration
-```
+<table>
+  <tr>
+    <td width="65%">
+      <strong>Location</strong><br>Indonesia
+      <br><br>
+      <strong>Role</strong><br>Backend Developer
+      <br><br>
+      <strong>Current Focus</strong><br>Laravel, PostgreSQL, AI/ML
+      <br><br>
+      <strong>Specialties</strong><br>API Development, Database Design, DevOps
+    </td>
+    <td width="35%" align="center">
+      <img src="https://media.giphy.com/media/KEATEV6uaagupaQEXW/giphy.gif" alt="Pixel night city" width="100%">
+    </td>
+  </tr>
+</table>
 
-## <img src="https://media.giphy.com/media/13jiuuHBjn6okE/giphy.gif" width="44" alt="Pixel city"> `LOADOUT / TECH STACK`
+## **Tech Stack**
 
 <div align="center">
 
@@ -47,43 +54,23 @@ STATUS    : Open to collaboration
 
 </div>
 
-## `QUEST_LOG / CURRENTLY`
+## **Currently**
 
-- [x] Build APIs and databases with Laravel and PostgreSQL
-- [ ] Improve backend architecture and system performance
-- [ ] Explore AI and Machine Learning applications
-- [ ] Learn deeper Docker and CI/CD workflows
-- [ ] Collaborate on useful web and backend projects
+- Building APIs and databases with Laravel and PostgreSQL
+- Improving backend architecture and system performance
+- Exploring practical applications of AI and Machine Learning
+- Learning Docker and CI/CD workflows
+- Open to useful web and backend collaborations
 
-## `SPECIAL_SKILLS`
+## **Core Skills**
 
 |     `API DEVELOPMENT`     |  `DATABASE DESIGN`   |       `DEVOPS`       |        `AI EXPLORATION`        |
 | :-----------------------: | :------------------: | :------------------: | :----------------------------: |
 | RESTful APIs with Laravel | PostgreSQL and MySQL | Docker, Nginx, CI/CD | Python and text classification |
 
-## `GITHUB_STATS`
-
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=MuhammadAbiMuchtar&show_icons=true&hide_border=true&bg_color=0d1117&title_color=4ade80&icon_color=4ade80&text_color=c9d1d9">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=MuhammadAbiMuchtar&show_icons=true&hide_border=true&bg_color=0d1117&title_color=4ade80&icon_color=4ade80&text_color=c9d1d9" alt="GitHub stats">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadAbiMuchtar&layout=compact&hide_border=true&bg_color=0d1117&title_color=4ade80&text_color=c9d1d9">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadAbiMuchtar&layout=compact&hide_border=true&bg_color=0d1117&title_color=4ade80&text_color=c9d1d9" alt="Top languages">
-</picture>
-
-<br>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MuhammadAbiMuchtar&hide_border=true&background=0d1117&ring=4ade80&fire=4ade80&currStreakLabel=4ade80&sideLabels=c9d1d9&dates=8b949e" alt="GitHub streak">
-
-</div>
-
-<div align="center">
-
-## `CO-OP MODE`
+## **Collaboration**
 
 I am open to collaborating on web, backend, and database projects.
 
