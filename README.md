@@ -18,6 +18,7 @@
 <p align="left"><img src="./assets/about_me_pixel.gif" alt="About Me" width="320"></p>
 
 I am a Backend Developer with a background in Information Technology, focused on building reliable APIs and well-structured databases with Laravel and PostgreSQL. I am interested in backend architecture and practical AI/ML, and I value clean, maintainable solutions.
+I specialize in developing reliable APIs and well-structured databases using Laravel and PostgreSQL. My interests include backend architecture and the practical application of AI and machine learning.
 
 <p align="center">
   <img src="https://img.shields.io/badge/LOCATION-Indonesia-0d1117?style=for-the-badge&labelColor=155e75&logo=googlemaps&logoColor=67d6e8" alt="Location: Indonesia">
@@ -47,7 +48,11 @@ I am a Backend Developer with a background in Information Technology, focused on
 
 <p align="center"><img src="./assets/5_collaboration.gif" alt="Collaboration" width="320"></p>
 
-I am open to collaborating on backend and web projects. Feel free to contact me using the links above.
+<p align="center">
+  I welcome opportunities to collaborate on backend and web development projects. Please feel free to contact me through the links provided above.
+  <br><br>
+  <b>Thank you for visiting my profile.</b>
+</p>
 
 <p align="center">
   <img src="./assets/Driving%20Video%20Games%20GIF.gif" width="260" alt="Animated night-time driving game">
